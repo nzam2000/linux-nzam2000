@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-	<default sync-j="4"/>
+	<default sync-j="4" revision="wrynose"/>
 
 	<remote fetch="https://github.com/openembedded" name="openembedded"/>
 	<remote fetch="https://git.yoctoproject.org/git" name="yocto"/>
 	<remote fetch="https://github.com/nzam2000" name="nzam2000"/>
 
-	<project remote="openembedded" name="bitbake" revision="yocto-6.0"/>
-	<project remote="openembedded" name="openembedded-core" revision="yocto-6.0"/>
-	<project remote="yocto" name="meta-arm" revision="wrynose"/>
-	<project remote="yocto" name="meta-ti" revision="wrynose"/>
-	<project remote="nzam2000" name="meta-nzam2000" revision="wrynose">
+	<project remote="openembedded" name="bitbake" revision="2.18"/>
+	<project remote="openembedded" name="openembedded-core"/>
+	<project remote="yocto" name="meta-arm"/>
+	<project remote="yocto" name="meta-ti"/>
+	<project remote="nzam2000" name="meta-nzam2000">
 		<copyfile dest="init-build-env" src="init-build-env"/>
 	</project>
 </manifest>
