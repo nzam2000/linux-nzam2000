@@ -2,7 +2,7 @@
 <manifest>
 	<default sync-j="4"/>
 
-	<remote fetch="git://git.openembedded.org" name="openembedded"/>
+	<remote fetch="https://github.com/openembedded" name="openembedded"/>
 	<remote fetch="https://git.yoctoproject.org/git" name="yocto"/>
 	<remote fetch="https://github.com/nzam2000" name="nzam2000"/>
 
