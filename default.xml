@@ -11,6 +11,6 @@
 	<project remote="yocto" name="meta-arm" revision="wrynose"/>
 	<project remote="yocto" name="meta-ti" revision="wrynose"/>
 	<project remote="nzam2000" name="meta-nzam2000" revision="wrynose">
-		<copyfile dest="init-build-env" src="init-build-env">
+		<copyfile dest="init-build-env" src="init-build-env"/>
 	</project>
 </manifest>
